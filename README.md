@@ -74,5 +74,9 @@ Visit [http://localhost:8000/](http://localhost:8000/) in your browser.
 
 ---
 
+## Author
+
+Built by **Vipin S S** · [vipinss.dev](https://vipinss.dev) · [GitHub](https://github.com/ivipin7) · [LinkedIn](https://www.linkedin.com/in/vipin-s-s-/)
+
 ## License
 See [LICENSE](LICENSE) for details.
